@@ -1,0 +1,14 @@
+{
+  "tasks": 10,
+  "attempts": 40,
+  "kept": 17,
+  "rejected": 23,
+  "pass_rate": 0.425,
+  "tasks_with_pass": 7,
+  "tasks_with_mixed_results": 5,
+  "reasons": {
+    "ok": 17,
+    "over_budget": 16,
+    "wrong_goal": 7
+  }
+}

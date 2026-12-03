@@ -1,0 +1,20 @@
+test_published_dataset (lab.test_lab.LabTests.test_published_dataset) ... ok
+test_reference (lab.test_lab.LabTests.test_reference) ... ok
+test_verifier_cases (lab.test_lab.LabTests.test_verifier_cases) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.032s
+
+OK
+exact budget: ok
+forged claim: invalid_format
+empty route: wrong_goal
+incomplete route: wrong_goal
+nested action: invalid_action
+boolean action: invalid_action
+cross a wall: blocked_cell
+leave the board: out_of_bounds
+loop: repeated_cell
+expensive route: over_budget
+append after goal: trailing_actions
+oversized route: too_many_steps
